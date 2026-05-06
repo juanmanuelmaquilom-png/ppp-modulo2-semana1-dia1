@@ -1,47 +1,47 @@
 Conceptos básicos de Express – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Manuel Maquilon Minota
+Fecha:6/05/2026
+Nombre de la rama:juan_maquilon
 
 Responde con tus propias palabras.
 
 1. ¿Qué es Express?
 
-Respuesta:
+Respuesta: Es un marco de trabajo (framework) para Node.js que facilita la creación de aplicaciones web y servidores de forma rápida.
 
 2. ¿Qué diferencia básica hay entre Node.js y Express?
 
-Respuesta:
+Respuesta: Node.js es el entorno de ejecución que permite usar JavaScript en el servidor, mientras que Express es una herramienta construida sobre Node para manejar rutas y servidores fácilmente.
 
 3. ¿Qué hace el comando npm install express?
 
-Respuesta:
+Respuesta: Descarga e instala la biblioteca de Express en la carpeta node_modules del proyecto para poder usarla en el código.
 
 4. ¿Qué hace el comando npm start en esta práctica?
 
-Respuesta:
+Respuesta: iniciar el servidor y ponerlo a la escucha de peticiones.
 
 5. ¿Qué es una ruta en Express?
 
-Respuesta:
+Respuesta: Es una dirección URL específica (como /inicio) que el servidor reconoce para ejecutar una función determinada.
 
 6. ¿Para qué usamos una ruta GET?
 
-Respuesta:
+Respuesta: Para solicitar y recibir datos del servidor, como cuando entramos a una página web para leer información.
 
 7. ¿Para qué usamos una ruta POST?
 
-Respuesta:
+Respuesta: Para enviar datos nuevos al servidor, por ejemplo, al enviar un formulario de registro o una propuesta.
 
 8. ¿Qué significa req en una ruta?
 
-Respuesta:
+Respuesta: Significa "request" (petición) y contiene toda la información que el cliente envía al servidor.
 
 9. ¿Qué significa res en una ruta?
 
-Respuesta:
+Respuesta: Significa "response" (respuesta) y es el objeto que usamos para enviarle información o archivos de vuelta al cliente.
 
 10. ¿Cómo puede servir Express para construir herramientas de comunicación comunitaria?
 
-Respuesta:
+Respuesta: Permite crear plataformas interactivas donde la comunidad puede ver noticias en tiempo real, enviar sus opiniones de forma segura y participar activamente en la toma de decisiones.

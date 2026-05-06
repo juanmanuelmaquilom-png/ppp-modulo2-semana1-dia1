@@ -1,8 +1,8 @@
 Reflexión sobre comunicación digital responsable – Módulo 2 Semana 1 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Juan Manuel Maquilon Minota
+Fecha:6/05/2026
+Nombre de la rama:juan_maquilon
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -18,4 +18,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 - transparencia
 
-Respuesta:
+Respuesta: Una comunidad necesita herramientas digitales eficientes porque estas fortalecen la participación ciudadana al eliminar las barreras físicas de comunicación. Al publicar información clara, se fomenta una transparencia real que genera confianza entre los líderes y los habitantes. Estas plataformas permiten recibir propuestas directas, facilitando una convivencia digital basada en el respeto y el diálogo constructivo. Además, contar con canales oficiales es fundamental para la prevención de desinformación, evitando rumores que puedan fracturar la armonía social. En última instancia, el uso responsable de la tecnología ayuda a consolidar una cultura de paz donde todos se sienten escuchados y valorados.
