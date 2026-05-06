@@ -6,15 +6,15 @@ const puerto = 3000
 app.use(express.text())
 
 app.get("/", (req, res) => {
-  res.send("Bienvenida comunidad. Este es un servidor Express para comunicación digital responsable.")
+  res.send("Bienvenid@s programadores. Este es un servidor para que puedad comunicar tus ideas a todos.")
 })
 
 app.get("/campania", (req, res) => {
-  res.send("Campaña: comunicación clara, convivencia digital y participación ciudadana.")
+  res.send("Publica tu campaña para comuncarsela a todos")
 })
 
 app.get("/avisos", (req, res) => {
-  res.send("Avisos comunitarios: verificar información, cuidar el lenguaje y evitar rumores.")
+  res.send("Avisos comunitarios: aqui podras encontrar y publicar informacion importante par la comunidad.")
 })
 
 app.post("/propuestas", (req, res) => {
